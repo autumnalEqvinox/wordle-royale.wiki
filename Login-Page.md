@@ -5,21 +5,21 @@ This page allows users that have already signed up to log in using their email a
 
 COMPONENTS
 
-login/page.tsx - file for displaying the login form 
-link - provides navigation from page to page 
-Swords & LogOut - icons used for the buttons on login page 
+* login/page.tsx - file for displaying the login form 
+* link - provides navigation from page to page 
+* Swords & LogOut - icons used for the buttons on login page 
 
 FUNCTIONS
 
-handleSubmit() - prevents the default form submission, trims the email, and attempts to sign in and then displays whether the submission was successful or a failure. 
+* handleSubmit() - prevents the default form submission, trims the email, and attempts to sign in and then displays whether the submission was successful or a failure. 
 
-signInWithEmailAndPassword() - authenticates email and password through Firebase 
+* signInWithEmailAndPassword() - authenticates email and password through Firebase 
 
-onAuthStateChanged() - monitors authenticaiton changes and updates the current user and loading state
+* onAuthStateChanged() - monitors authenticaiton changes and updates the current user and loading state
 
-handleLogout() - responsible for logging users out 
+* handleLogout() - responsible for logging users out 
 
-unsubscribe() - pages stops listening for authentication when the user navigates out of play page / when the page component unmounts. 
+* unsubscribe() - pages stops listening for authentication when the user navigates out of play page / when the page component unmounts. 
 
 FIREBASE
 
