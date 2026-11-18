@@ -22,6 +22,7 @@ handleLogout() - responsible for logging users out
 unsubscribe() - pages stops listening for authentication when the user navigates out of play page / when the page component unmounts. 
 
 FIREBASE
+
 The Firebase Authenticator handles the sign-in, sign-out, and authentication of each user and is connected through the imported "auth" from firebase 
 <img width="1202" height="811" alt="image" src="https://github.com/user-attachments/assets/2f42731d-d7fa-4ab2-a35b-171c04ab0956" />
 
