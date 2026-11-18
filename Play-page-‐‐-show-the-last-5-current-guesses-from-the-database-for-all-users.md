@@ -1,0 +1,3 @@
+<img width="811" height="266" alt="image" src="https://github.com/user-attachments/assets/5b0f73f3-1b16-4618-b50d-9f09a6b4282c" />
+
+There is more code to discuss, but the one that I worked on was making it where it will list all of the guesses in ascending order based on the time it was sent. So if the last five guesses were apple, break, snake, appel, and white, in intervals 2 minutes apart, then it will show in the first row apple, then the second row break, and so on and so forth. 
