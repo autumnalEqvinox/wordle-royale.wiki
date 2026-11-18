@@ -25,6 +25,10 @@ setDoc() - saves user and email in users->uid collection
 
 sendEmailVerification() - sends an email w/ verification link
 
+
+<img width="744" height="241" alt="image" src="https://github.com/user-attachments/assets/a8b5a3a8-f942-4047-8062-4c831f1602a9" />
+
+
 FIREBASE
 
 <img width="1680" height="661" alt="image" src="https://github.com/user-attachments/assets/bfa1ca87-b238-40f8-8e42-b3970dbbfdc3" />
