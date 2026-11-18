@@ -24,6 +24,8 @@ DATABASE COLLECTIONS:
 - game - new field "uniquegameID"
 
 
+<img width="1695" height="719" alt="image" src="https://github.com/user-attachments/assets/0b5f9783-11d7-449c-b804-e38b3bf393d3" />
+
 
 
 
