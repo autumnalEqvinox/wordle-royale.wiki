@@ -7,23 +7,23 @@ The signup page allows users to create an account through the input of a usernam
 
 COMPONENTS
 
-signup/page.tsx - displays registration form and Google sign-in button. 
-Link - provides navigation back to the home page 
-LogOut - icon for the back to home button 
+* signup/page.tsx - displays registration form and Google sign-in button. 
+* Link - provides navigation back to the home page 
+* LogOut - icon for the back to home button 
 
 FUNCTIONS 
 
-handleSubmit() - prevents default form submission, checks for password validation, updates profiles, saves the user information, and sends verification email 
+* handleSubmit() - prevents default form submission, checks for password validation, updates profiles, saves the user information, and sends verification email 
 
-createUserWIthEmailAndPassword() - creates the firebase authentication account 
+* createUserWIthEmailAndPassword() - creates the firebase authentication account 
 
-updateProfile() - sets user's Firebase display name to the username they entered 
+* updateProfile() - sets user's Firebase display name to the username they entered 
 
-doc() - references the Firestore doc. with their UID 
+* doc() - references the Firestore doc. with their UID 
 
-setDoc() - saves user and email in users->uid collection 
+* setDoc() - saves user and email in users->uid collection 
 
-sendEmailVerification() - sends an email w/ verification link
+* sendEmailVerification() - sends an email w/ verification link
 
 
 <img width="744" height="241" alt="image" src="https://github.com/user-attachments/assets/a8b5a3a8-f942-4047-8062-4c831f1602a9" />
